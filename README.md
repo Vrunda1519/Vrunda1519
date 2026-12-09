@@ -14,7 +14,7 @@ I’m a **Data Analyst** passionate about transforming data into meaningful insi
 * 💻 Working with **SQL and Python** to analyze and explore datasets
 * 📈 Developing my skills in **Power BI and Tableau** for data visualization and dashboarding
 
-### 🌱 I’m Currently Learning
+###  I’m Currently Learning
 
 * Advanced SQL & analytical queries
 * Python for Data Analysis
