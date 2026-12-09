@@ -66,7 +66,7 @@ Continuously improving my analytical and technical skills through hands-on proje
 
   ## 📂 Featured Projects
 
-### 💰 1. Finance Analytics – Microsoft Excel
+### 💰 1. Finance Analytics – Microsoft Excel(https://github.com/Vrunda1519/Finance-Analytics--Microsoft-Excel)
 
 - Analyzed financial performance using Profit & Loss (P&L) statements.
 - Examined financial results across fiscal years, markets, and months.
