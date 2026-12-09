@@ -1,4 +1,4 @@
-![Vrunda Shastri - Data Analyst](.github-banner.png).png
+
 
 Hi, I'm Vrunda Shastri
 
