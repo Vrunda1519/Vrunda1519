@@ -1,4 +1,4 @@
-![Vrunda Shastri - Data Analyst](https://github.com/Vrunda1519/Vrunda1519/blob/main/![Vrunda%20Shastri%20-%20Data%20Analyst](.github-banner.png).png.github-banner.png)
+![Vrunda Shastri - Data Analyst](.github-banner.png).png
 
 Hi, I'm Vrunda Shastri
 
