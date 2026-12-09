@@ -75,7 +75,7 @@ Continuously improving my analytical and technical skills through hands-on proje
 
 **Tools:** Microsoft Excel
 
-### 📈 2. Sales & Market Performance Analysis – Excel
+### 📈 2. Sales & Market Performance Analysis – Excel(https://github.com/Vrunda1519/Excel--Sales-Analytics)
 
 - Analyzed customer net sales and market performance.
 - Evaluated sales trends and market-versus-target performance.
