@@ -1,35 +1,42 @@
 
-# 👋 Hi, I'm Vrunda Shastri
+Hi, I'm Vrunda Shastri
 
-### 📊 Data Analyst | SQL | Python | Power BI | Tableau
+📊 Data Analyst | SQL | Python | Power BI | IBM Cognos | Excel
 
-I’m a **Data Analyst** passionate about transforming data into meaningful insights and supporting data-driven decision-making. I enjoy working with data, identifying patterns, solving analytical problems, and presenting insights through clear and effective visualizations.
+Data Analyst with 2+ years of professional experience in SQL, data analysis, data validation, reporting, and business intelligence across IT consulting and software development environments.
 
+Passionate about transforming raw data into meaningful insights through data analysis, data cleaning, exploratory data analysis, and interactive visualizations. I enjoy identifying trends, solving analytical problems, and presenting insights that support data-driven decision-making.
+
+--- 
+
+**Professional Development**
+
+Continuously improving my analytical and technical skills through hands-on projects and professional learning.
+
+-  Advanced SQL and analytical querying
+
+-  Python for Data Analysis
+
+-  Power BI and DAX
+
+-  Business Intelligence and dashboard development
+
+-  Data Visualization and Reporting
 ---
 
-### 🔭 I’m Currently Working On
+ **Areas of Interest**
 
-* 📊 Strengthening my skills in **Data Analytics** through hands-on learning
-* 🔍 Practicing **data cleaning, exploratory data analysis, and data visualization**
-* 💻 Working with **SQL and Python** to analyze and explore datasets
-* 📈 Developing my skills in **Power BI and Tableau** for data visualization and dashboarding
+-  Data Analytics & Business Intelligence
 
-###  I’m Currently Learning
+-  Exploratory Data Analysis
 
-* Advanced SQL & analytical queries
-* Python for Data Analysis
-* Power BI & Tableau
-* Exploratory Data Analysis
-* Business Intelligence & Data Visualization
+-  Business Performance Analysis
+
+-  Dashboard Development & Reporting
+
+-  Data-driven Decision Making
 
 ---
-
-### 👯 I’m Looking to Collaborate On
-
-* 📊 Data Analytics projects
-* 📈 Business Intelligence & visualization
-* 🔍 Exploratory Data Analysis
-* 💡 Data-driven problem solving
 
 ### 💬 Ask Me About
 
@@ -37,15 +44,16 @@ I’m a **Data Analyst** passionate about transforming data into meaningful insi
 
 ---
 
-## 🛠️ Technical Skills
+##  Technical Skills
 
-- *Languages:* Python, SQL
-- *Data Analysis:* Pandas, NumPy, EDA, Data Cleaning
-- *Visualization:* Matplotlib, Power BI, Tableau
-- *Excel:* Pivot Tables, XLOOKUP, Data Analysis
-- *Databases:* SQL Server, PostgreSQL, MySQL
-- *Analytics:* Statistical Analysis, Reporting, Data Interpretation
-  
+- **Languages:** Python, SQL
+- **Data Analysis:** Pandas, NumPy, Data Cleaning, Exploratory Data Analysis (EDA)
+- **Data Visualization:** Matplotlib, Power BI, IBM Cognos, Tableau
+- **Business Intelligence:** Dashboard Development, KPI Reporting, Data Visualization
+- **Excel:** Pivot Tables, XLOOKUP, Power Query, Data Analysis
+- **Databases:** SQL Server, PostgreSQL, MySQL
+- **Analytics:** Statistical Analysis, Data Validation, Reporting, Data Interpretation
+- **Tools:** Git, GitHub, DAX Studio
 ---
 
 ### 📜 Certifications & Learning
@@ -55,6 +63,29 @@ I’m a **Data Analyst** passionate about transforming data into meaningful insi
 
 ---
 
+  ## 📂 Featured Projects
+
+### 💰 1. Finance Analytics – Microsoft Excel
+
+- Analyzed financial performance using Profit & Loss (P&L) statements.
+- Examined financial results across fiscal years, markets, and months.
+- Analyzed revenue, expenses, and profitability trends.
+- Presented financial information through structured reports to support business performance analysis.
+
+**Tools:** Microsoft Excel
+
+### 📈 2. Sales & Market Performance Analysis – Excel
+
+- Analyzed customer net sales and market performance.
+- Evaluated sales trends and market-versus-target performance.
+- Created analytical reports to support business performance evaluation.
+
+**Tools:** Microsoft Excel, Pivot Tables
+
+
+*Explore my repositories to see my practical work in data analytics and business intelligence.*
+
+---
 ### 📫 Let's Connect
 
 <a href="https://www.linkedin.com/in/vrundashastri">   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
